@@ -1,0 +1,11 @@
+# Copy this to terraform.tfvars and fill in your values
+
+active_color = "blue"
+project_name = "edenos"
+env          = "prod"
+domain_name  = "hub.edenos.yourdomain.com"
+aws_profile  = "default"
+aws_account_id = "123456789012"
+github_owner = "your-github-username"
+github_repo  = "edenos-hub98"
+cloudflare_zone_id = "your-cloudflare-zone-id"

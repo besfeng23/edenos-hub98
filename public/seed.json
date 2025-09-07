@@ -1,0 +1,7 @@
+[
+  {"id":"D0001","action":"Demo Deploy","target":"Lambda","source":"Seed","status":"success"},
+  {"id":"D0002","action":"Demo Build","target":"Repo","source":"Seed","status":"failed"},
+  {"id":"N100","action":"NotionSync","target":"Page","source":"Notion","status":"success"},
+  {"id":"L200","action":"LinearTicket","target":"Issue","source":"Linear","status":"failed"},
+  {"id":"G300","action":"GitHubPR","target":"Repository","source":"GitHub","status":"pending"}
+]
